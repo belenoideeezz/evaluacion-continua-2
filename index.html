@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, viewport-fit=cover"
+    />
+    <title>Cartelera Cultural 2025 | Eventos Latinoamérica</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css"
+    />
+  </head>
+  <body>
+    <div class="app-container">
+      <header class="hero-section">
+        <h1>🎭 Cartelera Cultural 2025</h1>
+        <p>
+          Conciertos, teatro, danza, comedia y experiencias únicas en
+          Latinoamérica
+        </p>
+        <div class="filter-bar">
+          <button class="filter-btn active" data-filter="all">Todos</button>
+          <button class="filter-btn" data-filter="concierto">
+            🎵 Conciertos
+          </button>
+          <button class="filter-btn" data-filter="teatro">🎭 Teatro</button>
+          <button class="filter-btn" data-filter="festival">
+            🎪 Festivales
+          </button>
+          <button class="filter-btn" data-filter="gratis">✨ Gratis</button>
+        </div>
+      </header>
+
+      <div id="eventsGrid" class="events-grid">
+        <div class="loading-spinner">
+          <i class="fas fa-spinner fa-pulse"></i> Cargando eventos...
+        </div>
+      </div>
+
+      <footer class="footer-note">
+        <i class="fas fa-music"></i> Cartelera oficial 2025 · Todos los precios
+        y fechas sujetos a disponibilidad · <i class="fas fa-map-pin"></i> Vive
+        la cultura en Latinoamérica
+      </footer>
+    </div>
+
+    <div id="bookingModal" class="modal">
+      <div class="modal-content">
+        <span class="modal-close">&times;</span>
+        <div class="modal-icon">
+          <i class="fas fa-check-circle"></i>
+        </div>
+        <h3 id="modalTitle">¡Entrada reservada!</h3>
+        <p id="modalMessage">
+          Has seleccionado un evento. Pronto recibirás más información.
+        </p>
+        <button class="modal-btn" onclick="closeModal()">
+          Continuar explorando
+        </button>
+      </div>
+    </div>
+
+    <div id="toast" class="toast">
+      <i class="fas fa-shopping-cart"></i>
+      <span id="toastMessage">Evento agregado</span>
+    </div>
+
+    <script src="events-data.js"></script>
+    <script src="main.js"></script>
+  </body>
+</html>
